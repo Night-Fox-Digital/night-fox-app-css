@@ -1,4 +1,5 @@
 .buttons{white-space:nowrap;}
+.buttons .button{padding:15px;}
 
 .button{position:relative; display:inline-block; text-align:center; min-width:50px; height:50px; line-height:50px; border-radius:$border-radius; border:1px solid rgba($primary-color,0.5); color:$primary-color; background:$inverse-color; font-weight:600; font-size:18px; margin-left:5px;}
 .button.text-based{padding:0px 15px; font-size:13px; height:35px; line-height:35px; margin:2.5px 0px 2.5px 5px;}
